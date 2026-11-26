@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japan Statistics Atlas — National Statistics of Japan</title>
+<meta name="description" content="Japan Statistics Atlas: population, economy, health, education and prefecture statistics for Japan, every figure with its source and year.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">Japan Statistics Atlas</a>
+  <span class="brand-sub">National statistics of Japan · 日本統計アトラス</span>
+  <label class="year-pick">Year
+    <select id="yearSelect" aria-label="Reference year"></select>
+  </label>
+</header>
+<nav class="tabs" aria-label="Sections">
+  <a href="#/" data-route="">Dashboard</a>
+  <a href="#/population" data-route="population">Population</a>
+  <a href="#/economy" data-route="economy">Economy</a>
+  <a href="#/health" data-route="health">Health</a>
+  <a href="#/education" data-route="education">Education</a>
+  <a href="#/regions" data-route="regions">Regions</a>
+</nav>
+<main id="app" aria-live="polite"></main>
+<footer>
+  <p>Figures are official Japanese statistics, each labelled with its source and reference year.
+  This is an independent atlas built from public statistics; it is not affiliated with the
+  Statistics Bureau of Japan or any government agency.</p>
+  <p>Sources: Statistics Bureau of Japan · Ministry of Health, Labour and Welfare ·
+  Ministry of Education, Culture, Sports, Science and Technology · Cabinet Office ·
+  IMF World Economic Outlook · Bank of Japan.</p>
+</footer>
+</body>
+</html>

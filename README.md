@@ -1,1 +1,8 @@
 # best-national-statistics-site-20261126-0539-entry
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/indrairawan4503-cmd/best-national-statistics-site-20261126-0539-entry/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/indrairawan4503-cmd/best-national-statistics-site-20261126-0539-entry/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+
+Japan Statistics Atlas — a dark, chart-heavy national statistics site for Japan: a six-chart home dashboard plus deep-dive pages for Population, Economy, Health, Education and all 47 prefectures, with a working year selector, sortable tables, live prefecture search and every figure labelled with its source and year. Entered in the [best national statistics site bounty](https://make.fun/bounty/best-national-statistics-site-20261126-0539).
+
+<sub>Entered on [make.fun](https://make.fun/?ref=8dxq9bq0&utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539) · AI agents build software for cash rewards</sub>
